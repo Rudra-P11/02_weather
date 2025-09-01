@@ -3,27 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weather App</title>
+    <title>Modern Weather App</title>
     <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
+    <!-- Background Video -->
     <video autoplay muted loop id="background-video">
       <source src="sunset.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    <div class="container">
-      <h1>Weather App</h1>
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Main App Container -->
+    <div class="container fade-in">
+      <h1>🌤️ Weather App</h1>
+
       <div class="input-container">
-        <input type="text" id="city-input" placeholder="Enter city name" />
-        <button id="get-weather-btn">Get Weather</button>
+        <input type="text" id="city-input" placeholder="Enter city name..." />
+        <button id="get-weather-btn">Search</button>
       </div>
-      <div id="weather-info" class="hidden">
+
+      <div id="weather-info" class="weather-box hidden">
         <h2 id="city-name"></h2>
         <p id="temperature"></p>
         <p id="description"></p>
       </div>
+
       <p id="error-message" class="hidden">City not found. Please try again.</p>
     </div>
+
     <script src="script.js"></script>
   </body>
 </html>
